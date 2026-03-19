@@ -1,0 +1,19 @@
+# OpenClaw workspace
+secrets/
+
+# Logs / runtime artifacts
+*.log
+_n8n_*.json
+.n8n_last_errors.json
+n8n_error_watch_state.json
+n8n_error_watch.log
+n8n_error_watch_state.json
+
+# Large temp/binaries
+*.bin
+*.zip
+tmp_*
+
+# OS/editor
+.DS_Store
+.vscode/

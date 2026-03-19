@@ -1,0 +1,3 @@
+[submodule "flyers-workflow"]
+	path = flyers-workflow
+	url = git@github.com:fratza/flyers-workflow.git
